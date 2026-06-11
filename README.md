@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Disease Prediction System
 
 ## Project Overview
